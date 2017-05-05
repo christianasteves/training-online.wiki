@@ -34,6 +34,6 @@ TekSlate is the largest provider of high quality online training courses. It is 
 
 For Free Demo Please Contact: USA: +1-973 9105 725; INDIA: +91-905 294 3388
 
-Url: tekslate.com/tableau-training/
+Url: https://tekslate.com/tableau-training/
 Email: Email Me Here
-Website URL : tekslate.com/
+Website URL : https://tekslate.com/
